@@ -1,0 +1,15 @@
+﻿구분,크기,성별,국적,추천차종,이미지_저장경로,원본_URL
+친환경,대형,남,국산,현대 그랜저 하이브리드,car_images_download\현대_그랜저_하이브리드.jpg,https://images.unsplash.com/photo-1563720223185-11003d516935?w=500
+친환경,대형,남,수입,테슬라 모델 X,car_images_download\테슬라_모델_X.jpg,https://images.unsplash.com/photo-1617788138017-80ad40651399?w=500
+친환경,소형,남,국산,현대 아반떼 하이브리드,car_images_download\현대_아반떼_하이브리드.jpg,https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=500
+친환경,소형,여,국산,기아 EV3,car_images_download\기아_EV3.jpg,https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=500
+친환경,소형,남,수입,BMW i4,car_images_download\BMW_i4.jpg,https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=500
+친환경,소형,여,수입,미니 일렉트릭,car_images_download\미니_일렉트릭.jpg,https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=500
+내연기관,대형,남,국산,제네시스 GV80,car_images_download\제네시스_GV80.jpg,https://images.unsplash.com/photo-1632245889029-e406faaa34cd?w=500
+내연기관,대형,여,국산,현대 팰리세이드,car_images_download\현대_팰리세이드.jpg,https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500
+내연기관,대형,남,수입,포르쉐 카이엔,car_images_download\포르쉐_카이엔.jpg,https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500
+내연기관,대형,여,수입,메르세데스 벤츠 GLE,car_images_download\메르세데스_벤츠_GLE.jpg,https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500
+내연기관,소형,남,국산,기아 셀토스,car_images_download\기아_셀토스.jpg,https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=500
+내연기관,소형,여,국산,쉐보레 트랙스 크로스오버,car_images_download\쉐보레_트랙스_크로스오버.jpg,https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=500
+내연기관,소형,남,수입,폭스바겐 골프 GTI,car_images_download\폭스바겐_골프_GTI.jpg,https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=500
+내연기관,소형,여,수입,메르세데스 벤츠 GLA,car_images_download\메르세데스_벤츠_GLA.jpg,https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500
